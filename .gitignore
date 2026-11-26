@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+models/
+runs/
+results/
+*.pt
+.venv/
+venv/
